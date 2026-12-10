@@ -1628,10 +1628,10 @@
           <div class="brand-mark">◔</div>
           <div>
             <div class="eyebrow">ARCADE · AFTER DARK</div>
-            <h1>Pacman Ghost Hound Edition</h1>
+            <h1>GhostHound</h1>
           </div>
         </div>
-        <div class="version"><i class="dot"></i> GHOSTHOUND v3.1</div>
+        <div class="version"><i class="dot"></i> GHOSTHOUND v3.2</div>
       </header>
       <div class="layout">
         <section class="board-card">
@@ -1657,7 +1657,7 @@
             </div>
           </div>
           <div class="canvas-wrap">
-            <canvas id="game" width="840" height="930" tabindex="0" aria-label="Pacman maze game"></canvas>
+            <canvas id="game" width="840" height="930" tabindex="0" aria-label="GhostHound maze game"></canvas>
             <div class="hound-banner" id="houndBanner">Releasing The Ghost Hound</div>
             <div class="toasts minor" id="toastMinor" aria-live="polite"></div>
             <div class="toasts major" id="toastMajor" aria-live="assertive"></div>
@@ -1744,7 +1744,7 @@
           </div>
         </aside>
       </div>
-      <div class="footer">GHOSTHOUND v3.1 · THREE WORLDS · FOUR GHOSTS + THE HOUND</div>
+      <div class="footer">GHOSTHOUND v3.2 · THREE WORLDS · FOUR GHOSTS + THE HOUND</div>
     </main>
     <script>
       (() => {
@@ -5741,7 +5741,7 @@
           DANCE_ORB_GAP = 2, // squares between the orbs along the route
           DANCE_ROUTE_IDLE_MS = 7000, // a route he doesn't follow is replaced after this long
           DANCE_ROUTE_PTS = 250000, // the whole route taken in order (PERFECT ROUTINE): this x (1 + everyone dancing)
-          DANCE_BALL_ORBS = 40, // orbs that fill the disco ball (user follow-up: 40, was 20; the rest of this block: my numbers)
+          DANCE_BALL_ORBS = 25, // orbs that fill the disco ball (v3.2 user: 25; v3.1 user follow-up: 40, was 20; the rest of this block: my numbers)
           DANCE_DROP_MS = 1000, // the full ball's fall onto Pacman's square
           DANCE_SMASH_PTS = 10000000, // the ball smashing pays these (as the Road Runner's catch)...
           DANCE_SMASH_MEN = 10,
@@ -28264,7 +28264,7 @@
         }
         const screens = {
           start: () => `${art}
-            <div class="kicker">GhostHound · v3.1</div>
+            <div class="kicker">GhostHound · v3.2</div>
             <h2>Ready, player one?</h2>
             <p class="sub">Clear the maze, grab gold pellets and blast the Ghost Hound.</p>
             <label class="field"><span>YOUR NAME</span><input id="nameInput" maxlength="16" autocomplete="nickname" spellcheck="false" placeholder="Pacman" value="${esc(playerName)}" /></label>
@@ -28309,7 +28309,7 @@
             <div><button class="btn featbtn" type="button" data-act="features">🎛 PLAY A MINI-GAME<small>Try any prize, game, world or mode</small></button></div>
             <button class="btn ghost" type="button" data-act="menu">Change name</button>`,
           features: () => `
-            <div class="kicker">GhostHound · v3.1 · Mini-Games</div>
+            <div class="kicker">GhostHound · v3.2 · Mini-Games</div>
             <h2>Play a Mini-Game</h2>
             <p class="sub">Pick any prize, mini-game, world or special round and play a round with it straight away. Click once to read about it, twice (or PLAY) to start. Mini-Games don't go in the Hall of Fame.</p>
             ${FEATURE_GROUPS.map(
